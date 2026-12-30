@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-2.0-only
 """Simulate the complete service in memory. No real devices or root required."""
 import contextlib
 import io

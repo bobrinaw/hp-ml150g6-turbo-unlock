@@ -1,5 +1,7 @@
 # hp-ml150g6-turbo-unlock
 
+[![License: GPL v2](https://img.shields.io/badge/License-GPL_v2-blue.svg)](LICENSE)
+
 [English](README.md)
 
 Служба systemd для HP ProLiant ML150 G6 с двумя Xeon X5560, отключённым Turbo Boost и недоступным драйвером cpufreq. Снимает запрет Turbo на каждом сокете и запрашивает турборежим на 16 логических процессорах.

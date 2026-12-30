@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-2.0-only
 [Unit]
 Description=Dual Xeon X5560 Turbo Boost
 After=systemd-modules-load.service

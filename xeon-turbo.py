@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-2.0-only
 import os, signal, time
 from pathlib import Path
 

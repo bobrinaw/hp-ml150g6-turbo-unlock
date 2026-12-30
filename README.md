@@ -1,5 +1,7 @@
 # hp-ml150g6-turbo-unlock
 
+[![License: GPL v2](https://img.shields.io/badge/License-GPL_v2-blue.svg)](LICENSE)
+
 [Читать по-русски](README_RU.md)
 
 A Linux systemd service for a dual Xeon X5560 HP ProLiant ML150 G6 with Turbo Boost disabled and no working cpufreq driver. It clears the Turbo Disable bit on each socket and requests the turbo performance state on 16 logical CPUs.
