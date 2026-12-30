@@ -1,0 +1,14 @@
+[Unit]
+Description=Dual Xeon X5560 Turbo Boost
+After=systemd-modules-load.service
+
+[Service]
+Type=exec
+ExecStartPre=/usr/sbin/modprobe msr
+ExecStartPre=/usr/sbin/modprobe coretemp
+ExecStart=/usr/bin/python3 -I -u /usr/local/sbin/xeon-turbo.py
+Restart=no
+TimeoutStopSec=15s
+
+[Install]
+WantedBy=multi-user.target
